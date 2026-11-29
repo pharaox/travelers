@@ -1,0 +1,2 @@
+﻿l_polish:
+ invite_to_court_interaction_notification:1 "Joined [actor.Custom('GetCourt')|U]"

@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 0.16.1
+
+### Localization
+
+* Added English localization for Japanese and Polish.
+
 ## Version 0.16.0
 
 ### Compatibility
