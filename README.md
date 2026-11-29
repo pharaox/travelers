@@ -20,7 +20,7 @@ Since there are no travel events for non-ruler characters available in vanilla, 
 
 Due to the increased volume of travel caused by this mod and the new travel danger events mentioned above, more characters may die or get injured due to travel danger events than before. To compensate for this, the travel safety of all travel caused by this mod is increased compared to vanilla travel. If you prefer, you can increase it even further or decrease it to its default level via a game rule.
 
-Prisoners are a special case. Imprisoned characters always travel as companions of a "prisoner escort" group leader, who joins the imprisoner's court only temporarily and leaves on arrival, and may also get some of the danger events mentioned above. If their travel is aborted for any reason, for example death due to an event, all prisoners escape.
+Prisoners are a special case. Imprisoned characters always travel as companions of a "prisoner escort" group leader, who is either one of the imprisoner's courtiers (can be disabled via a game rule) or a wanderer who joins the imprisoner's court only temporarily and leaves on arrival, and may also get some of the danger events mentioned above. If their travel is aborted for any reason, for example death due to an event, all prisoners escape.
 
 Imprisoned rulers traveling to their jailor's capital are assigned a "prison guard" travel leader, can't add travel options, and other characters may not join their entourages. They also don't get any vanilla travel events, but may still be affected by the danger events mentioned above.
 
@@ -140,7 +140,7 @@ Due to the increased volume of travel caused by this mod and the new travel dang
 
 ### Prisoner Travel
 
-Imprisoned characters always travel as companions of a "prisoner escort" group leader, who joins the imprisoner's court only temporarily and leaves on arrival, similarly to characters joining court due to travel options. The escorting character may also get some of the danger events mentioned in [Travel and Danger Events](#travel-and-danger-events). If this character travel is aborted for any reason, for example death due to an event, all prisoners escape.
+Imprisoned characters always travel as companions of a "prisoner escort" group leader. This is one of the imprisoner's courtiers with suitable skills and traits if available, otherwise a wanderer at the imprisoner's capital or a newly created character, who joins the imprisoner's court only temporarily and leaves on arrival, similarly to characters joining court due to travel options. Courtiers can be excluded from escorting prisoners via the **Prisoner Escorts** game rule. The escorting character may also get some of the danger events mentioned in [Travel and Danger Events](#travel-and-danger-events). If this character travel is aborted for any reason, for example death due to an event, all prisoners escape.
 
 Unlike rulers that travel to their own realm capital, imprisoned rulers traveling to their jailor's capital are assigned a "prison guard" travel leader, can't add travel options, and other characters may not join their entourages. They also don't get any vanilla travel events, but may still be affected by the travel danger events mentioned above if they happen to the character who escorts them.
 

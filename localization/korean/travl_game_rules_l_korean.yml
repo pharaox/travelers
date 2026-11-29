@@ -47,6 +47,12 @@
  setting_travl_prisoner_event_chance_high: "#high 높음#!"
  setting_travl_prisoner_event_chance_high_desc: "포로 이벤트 발생 확률이 높습니다 (20%)."
 
+ rule_travl_prisoner_escorts: "#P 여행자:#! 죄수 호송인"
+ setting_travl_prisoner_escorts_courtiers: "궁정 신하 또는 방랑자"
+ setting_travl_prisoner_escorts_courtiers_desc: "죄수는 가능하면 적절한 능력과 특성을 가진 투옥자의 궁정 신하가 호송하며, 그렇지 않으면 투옥자의 수도에 있는 방랑자나 새로 생성된 인물이 호송합니다."
+ setting_travl_prisoner_escorts_wanderers: "#high 방랑자만#!"
+ setting_travl_prisoner_escorts_wanderers_desc: "죄수는 투옥자의 궁정 신하가 호송하지 않으며, 투옥자의 수도에 있는 방랑자나 새로 생성된 인물만 호송합니다."
+
  rule_travl_interaction_range: "#P 여행자들:#! 궁정으로 캐릭터 초대 범위"
  setting_travl_interaction_range_small: "#high 작음#!"
  setting_travl_interaction_range_small_desc: "외교 범위 내에 있는 캐릭터 중 150개의 지도 픽셀 내에 있는 캐릭터가 나열됩니다 (가장 빠름)."

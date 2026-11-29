@@ -47,6 +47,12 @@
  setting_travl_prisoner_event_chance_high: "#high Hoch#!"
  setting_travl_prisoner_event_chance_high_desc: "Die Chance auf Gefangenenereignisse ist hoch (20%)."
 
+ rule_travl_prisoner_escorts: "#P Reisende:#! Gefangeneneskorten"
+ setting_travl_prisoner_escorts_courtiers: "Höflinge oder Wanderer"
+ setting_travl_prisoner_escorts_courtiers_desc: "Gefangene werden von einem Höfling ihres Kerkermeisters mit passenden Fähigkeiten und Eigenschaften eskortiert, falls vorhanden, ansonsten von einem Wanderer am Hauptsitz des Kerkermeisters oder von einem neu erschaffenen Charakter."
+ setting_travl_prisoner_escorts_wanderers: "#high Nur Wanderer#!"
+ setting_travl_prisoner_escorts_wanderers_desc: "Gefangene werden nie von Höflingen ihres Kerkermeisters eskortiert, sondern nur von einem Wanderer am Hauptsitz des Kerkermeisters oder von einem neu erschaffenen Charakter."
+
  rule_travl_interaction_range: "#P Reisende:#! Reichweite für Hofeinladungen"
  setting_travl_interaction_range_small: "#high Gering#!"
  setting_travl_interaction_range_small_desc: "Charaktere in [Concept('diplomatic_range','diplomatischer Reichweite')|E], welche sich innerhalb von 150-Karten-Pixeln Entfernung befinden, werden gelistet (am flüssigsten)."

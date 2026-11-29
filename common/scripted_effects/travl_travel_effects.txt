@@ -1364,11 +1364,12 @@ travl_recruit_travel_leader_effect = {
 }
 
 travl_recruit_prison_guard_effect = {
-	# Try to find a suitable courtier or pool character, or else create a new one
+	# Try to find a suitable courtier (if allowed by game rules) or pool character, or else create a new one
 	clear_saved_scope = prison_guard
 	imprisoner = { save_temporary_scope_as = imprisoner1 }
 	if = {
 		limit = {
+			has_game_rule = travl_prisoner_escorts_courtiers
 			scope:imprisoner1 = {
 				any_courtier = {
 					travl_can_be_prison_guard_trigger = { ARMY_OWNER = scope:imprisoner1 }

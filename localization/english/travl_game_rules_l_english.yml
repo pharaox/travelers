@@ -47,6 +47,12 @@
  setting_travl_prisoner_event_chance_high: "#high High#!"
  setting_travl_prisoner_event_chance_high_desc: "Chance for prisoner events is high (20%)."
 
+ rule_travl_prisoner_escorts: "#P Travelers:#! Prisoner Escorts"
+ setting_travl_prisoner_escorts_courtiers: "Courtiers or Wanderers"
+ setting_travl_prisoner_escorts_courtiers_desc: "Prisoners are escorted by one of their imprisoner's courtiers with suitable skills and traits if available, otherwise by a wanderer at the imprisoner's capital, or by a newly created character."
+ setting_travl_prisoner_escorts_wanderers: "#high Wanderers Only#!"
+ setting_travl_prisoner_escorts_wanderers_desc: "Prisoners are never escorted by their imprisoner's courtiers, only by a wanderer at the imprisoner's capital, or by a newly created character."
+
  rule_travl_interaction_range: "#P Travelers:#! Invite Characters to Court Range"
  setting_travl_interaction_range_small: "#high Small#!"
  setting_travl_interaction_range_small_desc: "Characters in diplomatic range and located within 150 map-pixels are listed (fastest)."

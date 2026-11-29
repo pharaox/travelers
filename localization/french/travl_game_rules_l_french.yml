@@ -47,6 +47,12 @@
  setting_travl_prisoner_event_chance_high: "#high Élevée#!"
  setting_travl_prisoner_event_chance_high_desc: "La probabilité d'événements de prisonniers est élevée (20 %)."
 
+ rule_travl_prisoner_escorts: "#P Voyageurs:#! Escortes de prisonniers"
+ setting_travl_prisoner_escorts_courtiers: "Courtisans ou vagabonds"
+ setting_travl_prisoner_escorts_courtiers_desc: "Les prisonniers sont escortés par l'un des courtisans de leur geôlier ayant les compétences et les traits appropriés, s'il y en a, sinon par un vagabond présent dans la capitale du geôlier, ou par un personnage nouvellement créé."
+ setting_travl_prisoner_escorts_wanderers: "#high Vagabonds uniquement#!"
+ setting_travl_prisoner_escorts_wanderers_desc: "Les prisonniers ne sont jamais escortés par les courtisans de leur geôlier, seulement par un vagabond présent dans la capitale du geôlier, ou par un personnage nouvellement créé."
+
  rule_travl_interaction_range: "#P Voyageurs:#! Portée d'interaction 'Inviter des personnages à la Cour'"
  setting_travl_interaction_range_small: "#high Petite#!"
  setting_travl_interaction_range_small_desc: "Les personnages à portée diplomatique et situés dans un rayon de 150 pixels de la carte sont répertoriés (le plus vite)."

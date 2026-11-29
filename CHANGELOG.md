@@ -2,6 +2,10 @@
 
 ## Version 0.16.1
 
+### Game Rules
+
+* Added the *Prisoner Escorts* game rule, which can exclude the imprisoner's courtiers from escorting prisoners, so that only wanderers or newly created characters do it.
+
 ### Localization
 
 * Added English localization for Japanese and Polish.

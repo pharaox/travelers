@@ -110,6 +110,22 @@ travl_prisoner_event_chance = {
 	}
 }
 
+travl_prisoner_escorts = {
+	categories = {
+		travl_travelers
+	}
+
+	default = travl_prisoner_escorts_courtiers
+
+	travl_prisoner_escorts_courtiers = {
+		flag = GG_can_change_rule
+	}
+
+	travl_prisoner_escorts_wanderers = {
+		flag = GG_can_change_rule
+	}
+}
+
 travl_interaction_range = {
 	categories = {
 		travl_travelers tweaks historicity

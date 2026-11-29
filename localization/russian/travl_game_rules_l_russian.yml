@@ -47,6 +47,12 @@
  setting_travl_prisoner_event_chance_high: "#high Высокий#!"
  setting_travl_prisoner_event_chance_high_desc: "Шанс событий с заключенными высокий (20%)."
 
+ rule_travl_prisoner_escorts: "#P Путешественники:#! Конвой заключенных"
+ setting_travl_prisoner_escorts_courtiers: "Придворные или скитальцы"
+ setting_travl_prisoner_escorts_courtiers_desc: "Заключенных сопровождает один из придворных тюремщика с подходящими навыками и чертами, если такой есть, иначе скиталец в столице тюремщика или новый персонаж."
+ setting_travl_prisoner_escorts_wanderers: "#high Только скитальцы#!"
+ setting_travl_prisoner_escorts_wanderers_desc: "Заключенных никогда не сопровождают придворные тюремщика, только скиталец в столице тюремщика или новый персонаж."
+
  rule_travl_interaction_range: "#P Путешественники:#! Радиус 'Пригласить персонажей ко двору'"
  setting_travl_interaction_range_small: "#high Маленький#!"
  setting_travl_interaction_range_small_desc: "Перечислены персонажи, находящиеся в дипломатическом радиусе и в радиусе 150 пикселей карты (наиболее быстро)."
