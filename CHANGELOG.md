@@ -10,6 +10,11 @@
 
 * Added the *Prisoner Escorts* game rule, which can exclude the imprisoner's courtiers from escorting prisoners, so that only wanderers or newly created characters do it.
 
+### Fixes
+
+* Fixed characters sometimes traveling to the wrong court when they join or leave a court, or when their liege gains or loses a title or moves their capital.
+* Fixed an error when a prison guard who is already in the pool stops leading a travel.
+
 ### Localization
 
 * Added English localization for Japanese and Polish.

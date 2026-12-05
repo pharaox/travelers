@@ -1259,7 +1259,7 @@ travl_set_destination_effect = {
 travl_notify_liege_effect = {
 	# Trigger on_courtier_event event for liege
 	liege ?= {
-		save_temporary_scope_as = liege
+		save_temporary_scope_as = travl_liege
 		if = {
 			limit = {
 				is_alive = yes
@@ -1267,7 +1267,7 @@ travl_notify_liege_effect = {
 			}
 
 			# Determine destination
-			travl_set_destination_effect = { RECEIVER = scope:liege }
+			travl_set_destination_effect = { RECEIVER = scope:travl_liege }
 
 			# Trigger travl_on_courtier_event if needed
 			if = {
@@ -1285,7 +1285,7 @@ travl_notify_liege_effect = {
 
 travl_notify_courtiers_effect = {
 	# Trigger on_liege_event event for prisoners, hostages, guests, and courtiers
-	save_temporary_scope_as = liege
+	save_temporary_scope_as = travl_liege
 	if = {
 		limit = {
 			is_alive = yes
@@ -1317,7 +1317,7 @@ travl_notify_courtiers_effect = {
 		}
 
 		# Determine destination
-		travl_set_destination_effect = { RECEIVER = scope:liege }
+		travl_set_destination_effect = { RECEIVER = scope:travl_liege }
 
 		# Trigger travl_on_liege_event for all courtiers if needed
 		every_in_list = {
@@ -1468,7 +1468,10 @@ travl_move_added_character_to_pool_effect = {
 		limit = { has_character_flag = travl_added_character }
 		#travl_debug_log_effect = { MSG = travl_debug_msg_moving_added_character_back_to_pool }
 		remove_character_flag = travl_added_character
-		select_and_move_to_pool_effect = yes
+		if = {
+			limit = { is_pool_character = no }
+			select_and_move_to_pool_effect = yes
+		}
 	}
 }
 
