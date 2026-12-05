@@ -1,0 +1,91 @@
+CK3: 1.21.1.1, mod: 0.16.1
+
+Departed as leader: 5442
+Departed as companion: 2280
+Departed as entourage: 2986
+- No event: 843
+Arrived as leader: 5212
+Arrived as companion: 2048
+Arrived as entourage: 2825
+
+on_join_court: 2799
+- on_marriage: 146
+- on_concubinage: 0
+- on_delayed_join_court: 52
+on_leave_court: 204
+on_imprison: 1009
+on_release_from_prison: 618
+on_title_gain: 359
+on_title_lost: 134
+on_realm_capital_change: 55
+on_guest_arrived: 244
+on_guest_moved: 22
+on_yearly_pulse: 362
+on_invalid_receiver: 18
+on_invalid_destination: 45
+on_liege_event: 3163
+on_courtier_event: 600
+on_teleport: 2
+on_invalid_location: 2
+escort: 756
+travel_event: 7
+
+Aborting travel to start travel: 541
+- imprisoned: 24
+Aborting travel completely: 136
+- imprisoned: 0
+Restoring location: 358
+Changing travel leader: 49
+Removing travel companion: 203
+Escaping from prison: 36
+Imprisoning: 11
+Creating prison guard character: 417
+
+Travel plan aborted: 128
+- imprisoned: 18
+Aborting travel for prison guard: 68
+
+Setting default location after arrival: 163
+
+Pulse event fired: 521
+
+Danger: Bandits event fired: 30
+Danger: Missing Companion event fired: 0
+Danger: Lost event fired: 13
+Danger: Out of Water event fired: 12
+Danger: Aftermath event fired: 6
+Danger: Sea Storm event fired: 0
+Danger: Avalanche event fired: 0
+Danger: Snowbound event fired: 21
+Danger: Ripped Sails event fired: 9
+Danger: Brush Fire event fired: 22
+Danger: Mosquitoes event fired: 10
+Danger: Beast Attack event fired: 19
+Danger: Spoiled Food event fired: 12
+Danger: Sickness event fired: 16
+Danger: Carrion event fired: 8
+Total danger events: 178
+- for prison guard: 85
+Character died: 17
+Character died while traveling: 605
+- ruler: 160
+
+Escape from Prison event fired: 69
+- option a success: 2
+- option a failure: 1
+- option b success: 2
+- option b failure: 5
+- option c success: 4
+- option c failure: 3
+- option d success: 2
+- option d failure: 0
+- option e success: 0
+- option e failure: 0
+- option z: 50
+Hostile Army event fired: 16
+- option a success: 2
+- option a failure: 14
+
+Starting travel with incorrect receiver: 0
+Removing travel plan: 22
+
