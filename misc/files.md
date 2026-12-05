@@ -22,5 +22,9 @@
 
 ### Implicit
 
+* `common/scripted_effects/00_prison_effects.txt`
+  * `escape_from_prison_effect`
+    * => `common/scripted_effects/travl_travel_effects.txt`
+      * `travl_escape_from_prison_effect`
 * `common/traits/00_traits.txt` => `common/scripted_triggers/travl_event_triggers.txt`
   * Terrain expert traits used in `travl_event_is_location_terrain_expert_trigger`
